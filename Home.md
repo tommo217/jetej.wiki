@@ -1,5 +1,3 @@
-# Documentation for Jetej
-
 # Basic Syntax
 Jetej composes of a `<game>` block, followed by any number of `<object>`, `<event>` and `<function>` blocks. 
 
